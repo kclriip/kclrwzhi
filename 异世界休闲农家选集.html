@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>异世界休闲农家选集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f8f8f8; /* 浅灰背景（匹配第一张图） */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .episode-selector {
+            width: 360px; /* 模块宽度（匹配第一张图） */
+            padding: 20px;
+            background-color: #fff; /* 白色背景 */
+            border-radius: 8px; /* 圆角边缘 */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* 轻微阴影 */
+        }
+        
+        .selector-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0f0f0; /* 分隔线 */
+        }
+        
+        .selector-title {
+            font-size: 24px;
+            color: orange; /* 橙色标题（第一张图样式） */
+        }
+        
+        .total-episodes {
+            font-size: 16px;
+            color: #666; /* 灰色“12话”（第一张图样式） */
+        }
+        
+        .episode-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3列网格（第一张图布局） */
+            gap: 12px; /* 按钮间距 */
+        }
+        
+        .episode-btn {
+            width: 100%;
+            height: 56px; /* 按钮高度（第一张图尺寸） */
+            border: none;
+            border-radius: 8px; /* 圆角矩形（第一张图样式） */
+            background-color: #eaeaea; /* 浅灰背景（未选中） */
+            color: #555; /* 深灰文字 */
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .episode-btn:hover {
+            background-color: #e0e0e0; /* hover加深（第一张图交互） */
+        }
+        
+        .episode-btn.active {
+            background-color: #ffd1d1; /* 浅红高亮（第一张图“第02话”样式） */
+            color: #333; /* 深色文字 */
+        }
+    </style>
+</head>
+<body>
+    <div class="episode-selector">
+        <div class="selector-header">
+            <h2 class="selector-title">异世界休闲农家</h2>
+            <div class="total-episodes">12 话</div>
+        </div>
+        <div class="episode-grid">
+            <!-- 按钮样式匹配第一张图，跳转链接匹配第二张图（无空格命名） -->
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第一集.html'">第01话</button>
+            <button class="episode-btn active" onclick="location.href='异世界休闲农家/异世界休闲农家第二集.html'">第02话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第三集.html'">第03话</button>
+            
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第四集.html'">第04话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第五集.html'">第05话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第六集.html'">第06话</button>
+            
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第七集.html'">第07话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第八集.html'">第08话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第九集.html'">第09话</button>
+            
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第十集.html'">第10话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第十一集.html'">第11话</button>
+            <button class="episode-btn" onclick="location.href='异世界休闲农家/异世界休闲农家第十二集.html'">第12话</button>
+        </div>
+    </div>
+</body>
+</html>

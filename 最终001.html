@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>萤火观星河</title>
+  <style>
+    /* 基础样式 */
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h2 {
+      color: orange;
+    }
+
+    /* 图片容器样式（控制间距） */
+    .anime-item {
+      margin: 20px 0;
+      display: inline-block;
+    }
+
+    /* 图片默认样式 */
+    img {
+      width: 150px;
+      margin: 10px;
+      border: 2px solid #333;
+      border-radius: 8px; /* 可选：圆角边框 */
+      transition: transform 0.3s ease; /* 平滑过渡动画 */
+    }
+
+    /* 鼠标悬停时放大图片 */
+    img:hover {
+      transform: scale(1.2); /* 放大1.2倍 */
+      z-index: 10; /* 确保放大后的图片覆盖其他元素 */
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* 可选：添加阴影 */
+    }
+
+    /* 新增：链接样式（让图片点击区域更美观） */
+    a.anime-cover-link {
+      text-decoration: none; /* 去除链接默认下划线 */
+      display: inline-block; /* 让<a>包裹<img>时布局正常 */
+    }
+  </style>
+</head>
+
+<body>
+  <h2>萤火观星河</h2>
+  
+  <!-- 动漫海报：将封面图片包裹在<a>内，实现点击跳转 -->
+  <div class="anime-item">
+    <a href="异世界休闲农家选集.html" class="anime-cover-link">
+      <img src="异世界休闲农家封面.jpg" alt="异世界休闲农家">
+    </a>
+    <p>异世界休闲农家</p>
+  </div>
+
+  <!-- 其他动漫海报可按此格式继续添加 -->
+  <!-- 
+  <div class="anime-item">
+    <img src="其他海报.jpg" alt="其他动漫">
+    <p>其他动漫标题</p>
+  </div>
+  -->
+</body>
+
+</html>
